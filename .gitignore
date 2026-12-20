@@ -1,0 +1,3 @@
+node_modules
+dao/storage/restaurantList/*.json
+dao/storage/reservationList/*.json
